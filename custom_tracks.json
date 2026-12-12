@@ -1,6 +1,656 @@
 {
-  "tracks": {},
-  "uploads": {},
-  "renames": {},
-  "covers": {}
+  "tracks": {
+    "25319594": {
+      "title": "Мама, я люблю",
+      "artist": "Anacondaz",
+      "durationMs": 225126,
+      "enabled": true
+    },
+    "60441406": {
+      "title": "Gang Bang",
+      "artist": "Lida",
+      "durationMs": 179409,
+      "enabled": true
+    },
+    "60441408": {
+      "title": "Аспирин",
+      "artist": "Lida",
+      "durationMs": 166949,
+      "enabled": true
+    },
+    "60441412": {
+      "title": "Коля, Коля",
+      "artist": "Lida",
+      "durationMs": 67082,
+      "enabled": true
+    },
+    "60441416": {
+      "title": "Ешка",
+      "artist": "Lida",
+      "durationMs": 183566,
+      "enabled": true
+    },
+    "60441417": {
+      "title": "Ralph Lauren",
+      "artist": "Lida",
+      "durationMs": 279017,
+      "enabled": true
+    },
+    "60441422": {
+      "title": "Фенилэтиламин",
+      "artist": "Lida",
+      "durationMs": 216140,
+      "enabled": true
+    },
+    "60441423": {
+      "title": "Не пошлая Молли",
+      "artist": "Lida",
+      "durationMs": 154070,
+      "enabled": true
+    },
+    "61212406": {
+      "title": "ἄ㸄䀄㴄㸄 㼄〄䈄㠄",
+      "artist": "䰀椀搀愀",
+      "durationMs": 166713,
+      "enabled": true
+    },
+    "69420846": {
+      "title": "Фенибут",
+      "artist": "muzclub.net",
+      "durationMs": 163239,
+      "enabled": true
+    },
+    "69420850": {
+      "title": "На твиче",
+      "artist": "нексюша",
+      "durationMs": 174576,
+      "enabled": false
+    },
+    "76711317": {
+      "title": "Али Ули",
+      "artist": "Lida, S3RL",
+      "durationMs": 178315,
+      "enabled": true
+    },
+    "76711318": {
+      "title": "Анапа",
+      "artist": "Lida, DK",
+      "durationMs": 225492,
+      "enabled": true
+    },
+    "76711323": {
+      "title": "Слёзки",
+      "artist": "Lida",
+      "durationMs": 130041,
+      "enabled": true
+    },
+    "76711329": {
+      "title": "Я хочу быть Д",
+      "artist": "Lida, ЛСП",
+      "durationMs": 171053,
+      "enabled": true
+    },
+    "81624799": {
+      "title": "my sweet lullaby",
+      "artist": "zavet",
+      "durationMs": 133411,
+      "enabled": true
+    },
+    "83836715": {
+      "title": "Я НА ТАБЛАХ",
+      "artist": "MORGENSHTERN",
+      "durationMs": 145819,
+      "enabled": true
+    },
+    "86965378": {
+      "title": "Летняя",
+      "artist": "Lida",
+      "durationMs": 136206,
+      "enabled": true
+    },
+    "90841995": {
+      "title": "Город под подошвой",
+      "artist": "",
+      "durationMs": 197042,
+      "enabled": true
+    },
+    "91340238": {
+      "title": "Дом Периньон",
+      "artist": "Пошлая Молли",
+      "durationMs": 144222,
+      "enabled": true
+    },
+    "97495955": {
+      "title": "KLIKI",
+      "artist": "BUSHIDO ZHO feat. DooMee",
+      "durationMs": 138501,
+      "enabled": false
+    },
+    "103844886": {
+      "title": "ἄ㸄㐄㨄㸄㈄〄㴄",
+      "artist": "匀挀愀氀氀礀 䴀椀氀愀渀漀",
+      "durationMs": 133381,
+      "enabled": true
+    },
+    "103844890": {
+      "title": "ἄ㸄 ἄ伄䈄〄㰄",
+      "artist": "匀挀愀氀氀礀 䴀椀氀愀渀漀",
+      "durationMs": 114834,
+      "enabled": true
+    },
+    "103844892": {
+      "title": "ᴄ㔄㐄㸄㈄㸄㬄㔄㴄",
+      "artist": "匀挀愀氀氀礀 䴀椀氀愀渀漀",
+      "durationMs": 120033,
+      "enabled": true
+    },
+    "104427920": {
+      "title": "Дофамин",
+      "artist": "Скали Милана",
+      "durationMs": 110054,
+      "enabled": true
+    },
+    "104735373": {
+      "title": "глаза не врут",
+      "artist": "Кореш",
+      "durationMs": 110188,
+      "enabled": false
+    },
+    "106018754": {
+      "title": "PROJECT X",
+      "artist": "Heroinwater",
+      "durationMs": 131683,
+      "enabled": true
+    },
+    "106278184": {
+      "title": "Толпа",
+      "artist": "Кореш, treepside",
+      "durationMs": 111050,
+      "enabled": true
+    },
+    "107367768": {
+      "title": "Влюблино",
+      "artist": "Lida",
+      "durationMs": 181891,
+      "enabled": true
+    },
+    "109990535": {
+      "title": "Телеграм",
+      "artist": "Scally Milano",
+      "durationMs": 131161,
+      "enabled": false
+    },
+    "109990536": {
+      "title": "Могу Ли Я?",
+      "artist": "Scally Milano",
+      "durationMs": 109401,
+      "enabled": true
+    },
+    "109990537": {
+      "title": "ДЕНЬГИ В КЛУБЕ",
+      "artist": "Scally Milano",
+      "durationMs": 110707,
+      "enabled": true
+    },
+    "109996933": {
+      "title": "Новая рок звезда",
+      "artist": "Lida",
+      "durationMs": 74034,
+      "enabled": true
+    },
+    "109996934": {
+      "title": "Утро",
+      "artist": "Lida",
+      "durationMs": 151435,
+      "enabled": true
+    },
+    "109996936": {
+      "title": "Сумасшедшая",
+      "artist": "Lida, CMH, GSPD",
+      "durationMs": 159037,
+      "enabled": true
+    },
+    "109996942": {
+      "title": "Медляк",
+      "artist": "Lida",
+      "durationMs": 199997,
+      "enabled": true
+    },
+    "109996944": {
+      "title": "Новая рок звезда",
+      "artist": "Lida",
+      "durationMs": 74034,
+      "enabled": true
+    },
+    "109996948": {
+      "title": "Рок звезда должна умереть",
+      "artist": "Lida",
+      "durationMs": 126070,
+      "enabled": true
+    },
+    "111498364": {
+      "title": "Люби меня",
+      "artist": "CMH",
+      "durationMs": 167553,
+      "enabled": true
+    },
+    "111857721": {
+      "title": "Скажи мне кто ты",
+      "artist": "xmanera",
+      "durationMs": 131474,
+      "enabled": true
+    },
+    "114088774": {
+      "title": "Мимимамаму",
+      "artist": "Exile, Stopban, Dilblin",
+      "durationMs": 197407,
+      "enabled": true
+    },
+    "114382002": {
+      "title": "Барыга",
+      "artist": "madk1d",
+      "durationMs": 91353,
+      "enabled": true
+    },
+    "116649698": {
+      "title": "Сакура",
+      "artist": "163ONMYNECK",
+      "durationMs": 149267,
+      "enabled": true
+    },
+    "119296544": {
+      "title": "ПЕРЕВЕС",
+      "artist": "163ONMYNECK, SEEMEE",
+      "durationMs": 137172,
+      "enabled": true
+    },
+    "119469046": {
+      "title": "SWIFT",
+      "artist": "CMH",
+      "durationMs": 117185,
+      "enabled": true
+    },
+    "119469050": {
+      "title": "CMH TYPE BEAT",
+      "artist": "CMH",
+      "durationMs": 126537,
+      "enabled": true
+    },
+    "119890654": {
+      "title": "грустная история",
+      "artist": "madk1d",
+      "durationMs": 93022,
+      "enabled": true
+    },
+    "123382745": {
+      "title": "В этой траве",
+      "artist": "СЕРЕГА ПИРАТ",
+      "durationMs": 131736,
+      "enabled": true
+    },
+    "125752004": {
+      "title": "track [125752004].mp3",
+      "artist": "",
+      "durationMs": 98616,
+      "enabled": true
+    },
+    "130011719": {
+      "title": "рехаб",
+      "artist": "madk1d",
+      "durationMs": 91301,
+      "enabled": true
+    },
+    "131538268": {
+      "title": "Люби меня",
+      "artist": "CMH",
+      "durationMs": 167553,
+      "enabled": true
+    },
+    "131538271": {
+      "title": "Спрайт",
+      "artist": "CMH",
+      "durationMs": 132052,
+      "enabled": true
+    },
+    "133179861": {
+      "title": "ПАПА",
+      "artist": "тёмный принц, tewiq, FORTUNA 812",
+      "durationMs": 103001,
+      "enabled": true
+    },
+    "133901297": {
+      "title": "Аляска Куртка",
+      "artist": "Паранойя",
+      "durationMs": 121182,
+      "enabled": true
+    },
+    "135256909": {
+      "title": "АУТБРЭЙК",
+      "artist": "CMH, Слава КПСС",
+      "durationMs": 158253,
+      "enabled": true
+    },
+    "135256913": {
+      "title": "SEXXX TAPE",
+      "artist": "CMH",
+      "durationMs": 135892,
+      "enabled": true
+    },
+    "135256920": {
+      "title": "ПЛАКСА",
+      "artist": "CMH",
+      "durationMs": 121760,
+      "enabled": true
+    },
+    "135266727": {
+      "title": "цена",
+      "artist": "madk1d, паранойя",
+      "durationMs": 138348,
+      "enabled": true
+    },
+    "136901411": {
+      "title": "ты че обиделась",
+      "artist": "madk1d, тёмный принц",
+      "durationMs": 90047,
+      "enabled": true
+    },
+    "138778164": {
+      "title": "track [138778164].mp3",
+      "artist": "",
+      "durationMs": 99971,
+      "enabled": false
+    },
+    "139910364": {
+      "title": "track [139910364].mp3",
+      "artist": "",
+      "durationMs": 95138,
+      "enabled": false
+    },
+    "142512511": {
+      "title": "овердоз",
+      "artist": "тёмный принц",
+      "durationMs": 88790,
+      "enabled": true
+    },
+    "144622062": {
+      "title": "овердоз",
+      "artist": "тёмный принц",
+      "durationMs": 88790,
+      "enabled": true
+    },
+    "147993020": {
+      "title": "реквием2000",
+      "artist": "CMH",
+      "durationMs": 128993,
+      "enabled": true
+    },
+    "148715960": {
+      "title": "Гоблин",
+      "artist": "Платина",
+      "durationMs": 135997,
+      "enabled": true
+    },
+    "148716092": {
+      "title": "ХТТ",
+      "artist": "Платина",
+      "durationMs": 100444,
+      "enabled": true
+    },
+    "148716967": {
+      "title": "Ñàíòà Êëàóñ [muzfo.net]",
+      "artist": "Ïëàòèíà",
+      "durationMs": 121966,
+      "enabled": true
+    },
+    "148825093": {
+      "title": "Таблетка",
+      "artist": "PLOHOYPAREN",
+      "durationMs": 89838,
+      "enabled": true
+    },
+    "153436984": {
+      "title": "Дом Периньон",
+      "artist": "Пошлая Молли",
+      "durationMs": 144222,
+      "enabled": true
+    },
+    "153486403": {
+      "title": "paprika alt концовка",
+      "artist": "тёмный принц ",
+      "durationMs": 194691,
+      "enabled": true
+    },
+    "u178945545407119": {
+      "title": "Мне скучно",
+      "artist": "",
+      "durationMs": 141035,
+      "enabled": true
+    },
+    "u178945547523016": {
+      "title": "Хоум видео",
+      "artist": "CMH, Lida",
+      "durationMs": 193254,
+      "enabled": true
+    },
+    "u1789455513835868": {
+      "title": "ILD",
+      "artist": "CLONNEX",
+      "durationMs": 116245,
+      "enabled": true
+    },
+    "u1789455552870924": {
+      "title": "natura",
+      "artist": "",
+      "durationMs": 94563,
+      "enabled": true
+    },
+    "u1789457498633213": {
+      "title": "Solana Flipper",
+      "artist": "тёмный принц",
+      "durationMs": 66391,
+      "enabled": true
+    },
+    "u1789457556989386": {
+      "title": "Sosala",
+      "artist": "Skurt, Lida",
+      "durationMs": 160761,
+      "enabled": true
+    },
+    "u1789457672845883": {
+      "title": "project 1",
+      "artist": "тёмный принц x tewiq",
+      "durationMs": 111491,
+      "enabled": true
+    },
+    "u1789457697182874": {
+      "title": "Песня про пиво",
+      "artist": "Lida feat. CMH",
+      "durationMs": 112170,
+      "enabled": true
+    },
+    "u1789457791027271": {
+      "title": "Покой",
+      "artist": "",
+      "durationMs": 79203,
+      "enabled": true
+    },
+    "u1794145089092471": {
+      "title": "Розовое Вино 2",
+      "artist": "",
+      "durationMs": 216398,
+      "enabled": true
+    }
+  },
+  "uploads": {
+    "u178945545407119": {
+      "title": "Мне скучно",
+      "artistName": "Lida",
+      "durationMs": 141022,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "7714432",
+          "name": "Lida"
+        }
+      ]
+    },
+    "u178945547523016": {
+      "title": "Хоум видео",
+      "artistName": "Lida, CMH",
+      "durationMs": 193254,
+      "explicit": false,
+      "artists": [
+        {
+          "id": "7714432",
+          "name": "Lida"
+        },
+        {
+          "id": "5824240",
+          "name": "CMH"
+        }
+      ]
+    },
+    "u1789455513835868": {
+      "title": "ILD",
+      "artistName": "CLONNEX",
+      "durationMs": 116245,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "5801720",
+          "name": "CLONNEX"
+        }
+      ]
+    },
+    "u1789455552870924": {
+      "title": "natura",
+      "artistName": "тёмный принц",
+      "durationMs": 94563,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "23300354",
+          "name": "тёмный принц"
+        }
+      ]
+    },
+    "u1789457498633213": {
+      "title": "Solana Flipper",
+      "artistName": "тёмный принц",
+      "durationMs": 67128,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "23300354",
+          "name": "тёмный принц"
+        }
+      ]
+    },
+    "u1789457556989386": {
+      "title": "Sosala",
+      "artistName": "Skurt, Lida",
+      "durationMs": 160761,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "8706844",
+          "name": "Skurt"
+        },
+        {
+          "id": "7714432",
+          "name": "Lida"
+        }
+      ]
+    },
+    "u1789457672845883": {
+      "title": "project 1",
+      "artistName": "тёмный принц, tewiq",
+      "durationMs": 111491,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "23300354",
+          "name": "тёмный принц"
+        },
+        {
+          "id": "16946584",
+          "name": "tewiq"
+        }
+      ]
+    },
+    "u1789457697182874": {
+      "title": "Песня про пиво",
+      "artistName": "CMH, Lida",
+      "durationMs": 112170,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "5824240",
+          "name": "CMH"
+        },
+        {
+          "id": "7714432",
+          "name": "Lida"
+        }
+      ]
+    },
+    "u1789457791027271": {
+      "title": "Покой",
+      "artistName": "тёмный принц",
+      "durationMs": 79203,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "23300354",
+          "name": "тёмный принц"
+        }
+      ]
+    },
+    "u1794145089092471": {
+      "title": "Розовое Вино 2",
+      "artistName": "YUNG TRAPPA, MORGENSHTERN",
+      "durationMs": 216385,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "3325756",
+          "name": "YUNG TRAPPA"
+        },
+        {
+          "id": "5781113",
+          "name": "MORGENSHTERN"
+        }
+      ]
+    }
+  },
+  "renames": {
+    "60441412": "Коля, Коля",
+    "60441416": "Ешка",
+    "60441417": "Ralph Lauren",
+    "60441422": "Фенилэтиламин",
+    "83836715": "Я НА ТАБЛАХ",
+    "123382745": "В этой траве",
+    "137300017": "так похуй",
+    "144622062": "овердоз",
+    "u178945545407119": "Мне скучно",
+    "u178945547523016": "Хоум видео",
+    "u1789455513835868": "ILD",
+    "u1789455552870924": "natura",
+    "u1789457498633213": "Solana Flipper",
+    "u1789457556989386": "Sosala",
+    "u1789457672845883": "project 1",
+    "u1789457697182874": "Песня про пиво",
+    "u1789457791027271": "Покой",
+    "u1794145089092471": "Розовое Вино 2"
+  },
+  "covers": {
+    "u178945547523016": ".jpg",
+    "u1789455513835868": ".png",
+    "u1789455552870924": ".jpg",
+    "u178945545407119": ".jpg",
+    "u1789457556989386": ".png",
+    "u1789457672845883": ".png",
+    "u1789457791027271": ".png",
+    "u1794145089092471": ".jpeg"
+  }
 }
