@@ -473,6 +473,12 @@
       "artist": "",
       "durationMs": 216398,
       "enabled": true
+    },
+    "u234428085768458": {
+      "title": "12",
+      "artist": "MORGENSHTERN",
+      "durationMs": 177432,
+      "enabled": true
     }
   },
   "uploads": {
@@ -603,6 +609,18 @@
           "name": "MORGENSHTERN"
         }
       ]
+    },
+    "u234428085768458": {
+      "title": "12",
+      "artistName": "MORGENSHTERN",
+      "durationMs": 177432,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "5781113",
+          "name": "MORGENSHTERN"
+        }
+      ]
     }
   },
   "renames": {
@@ -631,6 +649,7 @@
     "u1789457556989386": ".png",
     "u1789457672845883": ".png",
     "u1789457791027271": ".png",
-    "u1794145089092471": ".jpeg"
+    "u1794145089092471": ".jpeg",
+    "u234428085768458": ".webp"
   }
 }
