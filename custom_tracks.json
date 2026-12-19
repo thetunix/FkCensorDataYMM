@@ -23,6 +23,22 @@
       "trackIds": [
         "u1797715812077454016"
       ]
+    },
+    "a1797716893008171419": {
+      "title": "4 DAYS AFTER HB",
+      "artists": [
+        {
+          "id": "7883696",
+          "name": "Heronwater"
+        }
+      ],
+      "type": "album",
+      "releaseDate": "2022-10-21",
+      "cover": ".png",
+      "explicit": false,
+      "trackIds": [
+        "u1797716893008818867"
+      ]
     }
   },
   "tracks": {
@@ -553,6 +569,12 @@
       "artist": "madk1d, tewiq, greyrock",
       "durationMs": 120686,
       "enabled": true
+    },
+    "u1797716893008818867": {
+      "title": "Нагреваю",
+      "artist": "Heronwater",
+      "durationMs": 210599,
+      "enabled": true
     }
   },
   "uploads": {
@@ -733,6 +755,20 @@
       "albumId": "a1797715812077540593",
       "trackNumber": 1,
       "discNumber": 1
+    },
+    "u1797716893008818867": {
+      "title": "Нагреваю",
+      "artistName": "Heronwater",
+      "durationMs": 210599,
+      "explicit": false,
+      "artists": [
+        {
+          "id": "7883696",
+          "name": "Heronwater"
+        }
+      ],
+      "album": "4 DAYS AFTER HB",
+      "albumId": "a1797716893008171419"
     }
   },
   "renames": {
@@ -757,7 +793,8 @@
     "u1794145089092471": "Розовое Вино 2",
     "u1797462360744528096": "мориарти",
     "u1797711724591585176": "MARTINE ROSE (OG Version)",
-    "u1797715812077454016": "MARTINE ROSE (OG Version)"
+    "u1797715812077454016": "MARTINE ROSE (OG Version)",
+    "u1797716893008818867": "Нагреваю"
   },
   "covers": {
     "91340238": ".png",
