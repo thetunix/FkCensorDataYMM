@@ -35,7 +35,7 @@
       "type": "album",
       "releaseDate": "2022-10-21",
       "cover": ".png",
-      "explicit": false,
+      "explicit": true,
       "trackIds": [
         "u1797716893008818867",
         "108046214"
