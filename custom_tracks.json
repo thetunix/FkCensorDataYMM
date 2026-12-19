@@ -1,5 +1,30 @@
 {
-  "albums": {},
+  "albums": {
+    "a1797715812077540593": {
+      "title": "madk1d tewiq greyrock — MARTINE ROSE OG Version",
+      "artists": [
+        {
+          "id": "13992820",
+          "name": "madk1d"
+        },
+        {
+          "id": "16946584",
+          "name": "tewiq"
+        },
+        {
+          "id": "8257520",
+          "name": "greyrock"
+        }
+      ],
+      "type": "single",
+      "releaseDate": "2025-12-23",
+      "cover": ".png",
+      "explicit": true,
+      "trackIds": [
+        "u1797715812077454016"
+      ]
+    }
+  },
   "tracks": {
     "25319594": {
       "title": "Мама, я люблю",
@@ -528,6 +553,12 @@
       "artist": "madk1d, tewiq, greyrock",
       "durationMs": 120686,
       "enabled": true
+    },
+    "u1797715812077454016": {
+      "title": "madk1d tewiq greyrock — MARTINE ROSE OG Version",
+      "artist": "madk1d, tewiq, greyrock",
+      "durationMs": 120686,
+      "enabled": true
     }
   },
   "uploads": {
@@ -704,6 +735,30 @@
           "name": "greyrock"
         }
       ]
+    },
+    "u1797715812077454016": {
+      "title": "madk1d tewiq greyrock — MARTINE ROSE OG Version",
+      "artistName": "madk1d, tewiq, greyrock",
+      "durationMs": 120686,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "13992820",
+          "name": "madk1d"
+        },
+        {
+          "id": "16946584",
+          "name": "tewiq"
+        },
+        {
+          "id": "8257520",
+          "name": "greyrock"
+        }
+      ],
+      "album": "madk1d tewiq greyrock — MARTINE ROSE OG Version",
+      "albumId": "a1797715812077540593",
+      "trackNumber": 1,
+      "discNumber": 1
     }
   },
   "renames": {
@@ -727,7 +782,8 @@
     "u1789457791027271": "Покой",
     "u1794145089092471": "Розовое Вино 2",
     "u1797462360744528096": "мориарти",
-    "u1797711724591585176": "MARTINE ROSE (OG Version)"
+    "u1797711724591585176": "MARTINE ROSE (OG Version)",
+    "u1797715812077454016": "madk1d tewiq greyrock — MARTINE ROSE OG Version"
   },
   "covers": {
     "91340238": ".png",
