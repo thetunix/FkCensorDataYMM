@@ -1,5 +1,30 @@
 {
-  "albums": {},
+  "albums": {
+    "a1797711724591900057": {
+      "title": "MARTINE ROSE (OG Version)",
+      "artists": [
+        {
+          "id": "13992820",
+          "name": "madk1d"
+        },
+        {
+          "id": "16946584",
+          "name": "tewiq"
+        },
+        {
+          "id": "8257520",
+          "name": "greyrock"
+        }
+      ],
+      "type": "single",
+      "releaseDate": "2026-12-19",
+      "cover": ".png",
+      "explicit": false,
+      "trackIds": [
+        "u1797711724591585176"
+      ]
+    }
+  },
   "tracks": {
     "25319594": {
       "title": "Мама, я люблю",
@@ -522,6 +547,12 @@
       "artist": "madk1d",
       "durationMs": 74397,
       "enabled": true
+    },
+    "u1797711724591585176": {
+      "title": "MARTINE ROSE (OG Version)",
+      "artist": "madk1d, tewiq, greyrock",
+      "durationMs": 120686,
+      "enabled": true
     }
   },
   "uploads": {
@@ -678,6 +709,30 @@
       ],
       "album": "Он сказал поехали!",
       "albumId": "28886598"
+    },
+    "u1797711724591585176": {
+      "title": "MARTINE ROSE (OG Version)",
+      "artistName": "madk1d, tewiq, greyrock",
+      "durationMs": 120686,
+      "explicit": false,
+      "artists": [
+        {
+          "id": "13992820",
+          "name": "madk1d"
+        },
+        {
+          "id": "16946584",
+          "name": "tewiq"
+        },
+        {
+          "id": "8257520",
+          "name": "greyrock"
+        }
+      ],
+      "album": "MARTINE ROSE (OG Version)",
+      "albumId": "a1797711724591900057",
+      "trackNumber": 1,
+      "discNumber": 1
     }
   },
   "renames": {
@@ -700,7 +755,8 @@
     "u1789457697182874": "Песня про пиво",
     "u1789457791027271": "Покой",
     "u1794145089092471": "Розовое Вино 2",
-    "u1797462360744528096": "мориарти"
+    "u1797462360744528096": "мориарти",
+    "u1797711724591585176": "MARTINE ROSE (OG Version)"
   },
   "covers": {
     "91340238": ".png",
