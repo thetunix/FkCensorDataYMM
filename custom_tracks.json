@@ -710,28 +710,8 @@
       "album": "Он сказал поехали!",
       "albumId": "28886598"
     },
-    "u1797711724591585176": {
-      "title": "MARTINE ROSE (OG Version)",
-      "artistName": "madk1d, tewiq, greyrock",
-      "durationMs": 120686,
-      "explicit": false,
-      "artists": [
-        {
-          "id": "13992820",
-          "name": "madk1d"
-        },
-        {
-          "id": "16946584",
-          "name": "tewiq"
-        },
-        {
-          "id": "8257520",
-          "name": "greyrock"
-        }
-      ]
-    },
     "u1797715812077454016": {
-      "title": "madk1d tewiq greyrock — MARTINE ROSE OG Version",
+      "title": "MARTINE ROSE (OG Version)",
       "artistName": "madk1d, tewiq, greyrock",
       "durationMs": 120686,
       "explicit": true,
