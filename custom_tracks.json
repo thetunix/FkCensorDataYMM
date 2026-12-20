@@ -815,8 +815,12 @@
     "21029804": "LIL NAKUR",
     "22838503": "GORILLA GLUE"
   },
-  "albumCovers": {},
-  "albumCoverVersions": {},
+  "albumCovers": {
+    "13554341": ".png"
+  },
+  "albumCoverVersions": {
+    "13554341": 1797805775455
+  },
   "albumRenames": {
     "22634923": "2 DAYS NO LEAN"
   },
