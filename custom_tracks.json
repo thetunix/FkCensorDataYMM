@@ -865,5 +865,14 @@
         }
       ]
     }
+  },
+  "albumTrackRefs": {
+    "24623062": [
+      {
+        "trackId": "150461750",
+        "discNumber": 1,
+        "trackNumber": null
+      }
+    ]
   }
 }
