@@ -582,6 +582,12 @@
       "artist": "Heronwater",
       "durationMs": 210599,
       "enabled": true
+    },
+    "u1798119076301328012": {
+      "title": "Нахуй тебя",
+      "artist": "uglystephan",
+      "durationMs": 120033,
+      "enabled": true
     }
   },
   "uploads": {
@@ -776,6 +782,21 @@
       ],
       "album": "4 DAYS AFTER HB",
       "albumId": "a1797716893008171419"
+    },
+    "u1798119076301328012": {
+      "title": "Нахуй тебя",
+      "artistName": "uglystephan",
+      "durationMs": 120033,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "8911627",
+          "name": "uglystephan"
+        }
+      ],
+      "album": "15",
+      "albumId": "24623062",
+      "trackNumber": 4
     }
   },
   "renames": {
@@ -804,7 +825,8 @@
     "u1797462360744528096": "мориарти",
     "u1797711724591585176": "MARTINE ROSE (OG Version)",
     "u1797715812077454016": "MARTINE ROSE (OG Version)",
-    "u1797716893008818867": "Нагреваю"
+    "u1797716893008818867": "Нагреваю",
+    "u1798119076301328012": "Нахуй тебя"
   },
   "covers": {
     "91340238": ".png",
