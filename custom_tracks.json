@@ -40,6 +40,26 @@
         "u1797716893008818867",
         "108046214"
       ]
+    },
+    "a1798328558131793445": {
+      "title": "люблю",
+      "artists": [
+        {
+          "id": "13992820",
+          "name": "madk1d"
+        },
+        {
+          "id": "23300354",
+          "name": "тёмный принц"
+        }
+      ],
+      "type": "single",
+      "releaseDate": "2025-09-07",
+      "cover": ".jpg",
+      "explicit": false,
+      "trackIds": [
+        "u1798328558131941100"
+      ]
     }
   },
   "tracks": {
@@ -600,6 +620,12 @@
       "artist": "uglystephan",
       "durationMs": 120033,
       "enabled": true
+    },
+    "u1798328558131941100": {
+      "title": "люблю",
+      "artist": "madk1d, тёмный принц",
+      "durationMs": 108729,
+      "enabled": true
     }
   },
   "uploads": {
@@ -809,6 +835,26 @@
       "album": "15",
       "albumId": "24623062",
       "trackNumber": 4
+    },
+    "u1798328558131941100": {
+      "title": "люблю",
+      "artistName": "madk1d, тёмный принц",
+      "durationMs": 108729,
+      "explicit": false,
+      "artists": [
+        {
+          "id": "13992820",
+          "name": "madk1d"
+        },
+        {
+          "id": "23300354",
+          "name": "тёмный принц"
+        }
+      ],
+      "album": "люблю",
+      "albumId": "a1798328558131793445",
+      "trackNumber": 1,
+      "discNumber": 1
     }
   },
   "renames": {
@@ -838,7 +884,8 @@
     "u1797711724591585176": "MARTINE ROSE (OG Version)",
     "u1797715812077454016": "MARTINE ROSE (OG Version)",
     "u1797716893008818867": "Нагреваю",
-    "u1798119076301328012": "Нахуй тебя"
+    "u1798119076301328012": "Нахуй тебя",
+    "u1798328558131941100": "люблю"
   },
   "covers": {
     "91340238": ".png",
