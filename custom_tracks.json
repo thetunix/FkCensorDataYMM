@@ -872,7 +872,7 @@
       "title": "Адреналин",
       "artistName": "Lida",
       "durationMs": 178521,
-      "explicit": false,
+      "explicit": true,
       "artists": [
         {
           "id": "7714432",
