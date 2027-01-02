@@ -60,6 +60,43 @@
       "trackIds": [
         "u1798328558131941100"
       ]
+    },
+    "a1798898900000431901": {
+      "title": "Кетаминовая яма 2",
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "type": "album",
+      "releaseDate": "2023-11-17",
+      "cover": ".png",
+      "explicit": true,
+      "trackIds": [
+        "u1798898900000431901",
+        "u1798898900000431902",
+        "u1798898900000431903",
+        "u1798898900000431904",
+        "u1798898900000431905",
+        "u1798898900000431906",
+        "u1798898900000431907",
+        "u1798898900000431908",
+        "u1798898900000431909",
+        "u1798898900000431910",
+        "u1798898900000431911",
+        "u1798898900000431912",
+        "u1798898900000431913",
+        "u1798898900000431914",
+        "u1798898900000431915",
+        "u1798898900000431916",
+        "u1798898900000431917",
+        "u1798898900000431918",
+        "u1798898900000431919",
+        "u1798898900000431920",
+        "u1798898900000431921",
+        "u1798898900000431922"
+      ]
     }
   },
   "tracks": {
@@ -638,6 +675,138 @@
       "artist": "Lida",
       "durationMs": 178521,
       "enabled": true
+    },
+    "u1798898900000431901": {
+      "title": "InTrO",
+      "artist": "5mewmet",
+      "durationMs": 77349,
+      "enabled": true
+    },
+    "u1798898900000431902": {
+      "title": "Мы не те",
+      "artist": "5mewmet",
+      "durationMs": 124552,
+      "enabled": true
+    },
+    "u1798898900000431903": {
+      "title": "Запускаю в нее свой :x",
+      "artist": "5mewmet",
+      "durationMs": 65358,
+      "enabled": true
+    },
+    "u1798898900000431904": {
+      "title": "Cherkashi",
+      "artist": "5mewmet",
+      "durationMs": 83592,
+      "enabled": true
+    },
+    "u1798898900000431905": {
+      "title": "?Anomaleverschiebung",
+      "artist": "5mewmet",
+      "durationMs": 190198,
+      "enabled": true
+    },
+    "u1798898900000431906": {
+      "title": "Мефистофель",
+      "artist": "5mewmet",
+      "durationMs": 86204,
+      "enabled": true
+    },
+    "u1798898900000431907": {
+      "title": "Zazagartner",
+      "artist": "5mewmet",
+      "durationMs": 111778,
+      "enabled": true
+    },
+    "u1798898900000431908": {
+      "title": "Витя",
+      "artist": "5mewmet",
+      "durationMs": 117525,
+      "enabled": true
+    },
+    "u1798898900000431909": {
+      "title": "Детские травмы",
+      "artist": "5mewmet",
+      "durationMs": 100493,
+      "enabled": true
+    },
+    "u1798898900000431910": {
+      "title": "Подарите зазу)))",
+      "artist": "5mewmet",
+      "durationMs": 99344,
+      "enabled": true
+    },
+    "u1798898900000431911": {
+      "title": "Забей на них...",
+      "artist": "5mewmet",
+      "durationMs": 109401,
+      "enabled": true
+    },
+    "u1798898900000431912": {
+      "title": "Ш",
+      "artist": "5mewmet",
+      "durationMs": 113058,
+      "enabled": true
+    },
+    "u1798898900000431913": {
+      "title": "Sugarflip",
+      "artist": "5mewmet",
+      "durationMs": 105404,
+      "enabled": true
+    },
+    "u1798898900000431914": {
+      "title": "Крест",
+      "artist": "5mewmet",
+      "durationMs": 123193,
+      "enabled": true
+    },
+    "u1798898900000431915": {
+      "title": "Сегодня ты тусишь!",
+      "artist": "5mewmet",
+      "durationMs": 92395,
+      "enabled": true
+    },
+    "u1798898900000431916": {
+      "title": "Футбол 2",
+      "artist": "5mewmet",
+      "durationMs": 121704,
+      "enabled": true
+    },
+    "u1798898900000431917": {
+      "title": "Xxmlgbeatskiller2009xx",
+      "artist": "5mewmet",
+      "durationMs": 133695,
+      "enabled": true
+    },
+    "u1798898900000431918": {
+      "title": "V Noski",
+      "artist": "5mewmet",
+      "durationMs": 88216,
+      "enabled": true
+    },
+    "u1798898900000431919": {
+      "title": "Ореол",
+      "artist": "5mewmet",
+      "durationMs": 89496,
+      "enabled": true
+    },
+    "u1798898900000431920": {
+      "title": "Plu Plu Plu Type Beat",
+      "artist": "5mewmet",
+      "durationMs": 96705,
+      "enabled": true
+    },
+    "u1798898900000431921": {
+      "title": "Последний танец",
+      "artist": "5mewmet",
+      "durationMs": 133878,
+      "enabled": true
+    },
+    "u1798898900000431922": {
+      "title": "OuTrO",
+      "artist": "5mewmet",
+      "durationMs": 179357,
+      "enabled": true
     }
   },
   "uploads": {
@@ -881,6 +1050,358 @@
       ],
       "album": "Жабы атаковали планету Земля",
       "albumId": "9337689"
+    },
+    "u1798898900000431901": {
+      "title": "InTrO",
+      "artistName": "5mewmet",
+      "durationMs": 77349,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 1,
+      "discNumber": 1
+    },
+    "u1798898900000431902": {
+      "title": "Мы не те",
+      "artistName": "5mewmet",
+      "durationMs": 124552,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 2,
+      "discNumber": 1
+    },
+    "u1798898900000431903": {
+      "title": "Запускаю в нее свой :x",
+      "artistName": "5mewmet",
+      "durationMs": 65358,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 3,
+      "discNumber": 1
+    },
+    "u1798898900000431904": {
+      "title": "Cherkashi",
+      "artistName": "5mewmet",
+      "durationMs": 83592,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 4,
+      "discNumber": 1
+    },
+    "u1798898900000431905": {
+      "title": "?Anomaleverschiebung",
+      "artistName": "5mewmet",
+      "durationMs": 190198,
+      "explicit": false,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 5,
+      "discNumber": 1
+    },
+    "u1798898900000431906": {
+      "title": "Мефистофель",
+      "artistName": "5mewmet",
+      "durationMs": 86204,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 6,
+      "discNumber": 1
+    },
+    "u1798898900000431907": {
+      "title": "Zazagartner",
+      "artistName": "5mewmet",
+      "durationMs": 111778,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 7,
+      "discNumber": 1
+    },
+    "u1798898900000431908": {
+      "title": "Витя",
+      "artistName": "5mewmet",
+      "durationMs": 117525,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 8,
+      "discNumber": 1
+    },
+    "u1798898900000431909": {
+      "title": "Детские травмы",
+      "artistName": "5mewmet",
+      "durationMs": 100493,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 9,
+      "discNumber": 1
+    },
+    "u1798898900000431910": {
+      "title": "Подарите зазу)))",
+      "artistName": "5mewmet",
+      "durationMs": 99344,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 10,
+      "discNumber": 1
+    },
+    "u1798898900000431911": {
+      "title": "Забей на них...",
+      "artistName": "5mewmet",
+      "durationMs": 109401,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 11,
+      "discNumber": 1
+    },
+    "u1798898900000431912": {
+      "title": "Ш",
+      "artistName": "5mewmet",
+      "durationMs": 113058,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 12,
+      "discNumber": 1
+    },
+    "u1798898900000431913": {
+      "title": "Sugarflip",
+      "artistName": "5mewmet",
+      "durationMs": 105404,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 13,
+      "discNumber": 1
+    },
+    "u1798898900000431914": {
+      "title": "Крест",
+      "artistName": "5mewmet",
+      "durationMs": 123193,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 14,
+      "discNumber": 1
+    },
+    "u1798898900000431915": {
+      "title": "Сегодня ты тусишь!",
+      "artistName": "5mewmet",
+      "durationMs": 92395,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 15,
+      "discNumber": 1
+    },
+    "u1798898900000431916": {
+      "title": "Футбол 2",
+      "artistName": "5mewmet",
+      "durationMs": 121704,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 16,
+      "discNumber": 1
+    },
+    "u1798898900000431917": {
+      "title": "Xxmlgbeatskiller2009xx",
+      "artistName": "5mewmet",
+      "durationMs": 133695,
+      "explicit": false,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 17,
+      "discNumber": 1
+    },
+    "u1798898900000431918": {
+      "title": "V Noski",
+      "artistName": "5mewmet",
+      "durationMs": 88216,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 18,
+      "discNumber": 1
+    },
+    "u1798898900000431919": {
+      "title": "Ореол",
+      "artistName": "5mewmet",
+      "durationMs": 89496,
+      "explicit": true,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 19,
+      "discNumber": 1
+    },
+    "u1798898900000431920": {
+      "title": "Plu Plu Plu Type Beat",
+      "artistName": "5mewmet",
+      "durationMs": 96705,
+      "explicit": false,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 20,
+      "discNumber": 1
+    },
+    "u1798898900000431921": {
+      "title": "Последний танец",
+      "artistName": "5mewmet",
+      "durationMs": 133878,
+      "explicit": false,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 21,
+      "discNumber": 1
+    },
+    "u1798898900000431922": {
+      "title": "OuTrO",
+      "artistName": "5mewmet",
+      "durationMs": 179357,
+      "explicit": false,
+      "artists": [
+        {
+          "id": "19513790",
+          "name": "5mewmet"
+        }
+      ],
+      "album": "Кетаминовая яма 2",
+      "albumId": "a1798898900000431901",
+      "trackNumber": 22,
+      "discNumber": 1
     }
   },
   "renames": {
